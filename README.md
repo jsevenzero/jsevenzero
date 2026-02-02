@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @jsevenzero
-- 👀 I’m interested in small board computing, 3d printing, cryptocurrency
+- 👀 I’m interested in small board computing, 3d printing, blockchain, agentic AI testing
 - 🌱 I’m currently learning ... python, git, marlin firmware development
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
